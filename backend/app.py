@@ -86,6 +86,15 @@ class State:
 
 
 S = State()
+# Slim deploy (512 MB free host): no torch, so clip upload and Try-a-frame are switched off. KESTREL_LITE=1 turns this on.
+LITE = os.environ.get("KESTREL_LITE") == "1"
+LITE_MSG = ("Not available on this free demo server: it has 512 MB of memory and the vision models (RT-DETR + CLIP) "
+            "need about 2 GB. Run the full build locally (see the README) to analyse your own footage.")
+
+
+def require_full():
+    if LITE:
+        raise HTTPException(503, LITE_MSG)
 
 
 def rows(cur):
@@ -113,7 +122,8 @@ def frame_json(fid, db=None):
 @app.get("/api/health")
 def health():
     return {"ok": True, "frames": S.db.execute("SELECT COUNT(*) FROM frames").fetchone()[0],
-            "llm_offline": S.vlm.offline, "llm_used_today": S.llm_used, "llm_daily_cap": DAILY_LLM_CAP}
+            "llm_offline": S.vlm.offline, "llm_used_today": S.llm_used, "llm_daily_cap": DAILY_LLM_CAP,
+            "lite": LITE, "lite_note": LITE_MSG if LITE else None}
 
 
 @app.get("/api/site")
@@ -522,6 +532,7 @@ async def upload(request: Request, file: UploadFile = File(...), waypoint: str =
                  zone: str | None = Form(None), day: str = Form("2026-12-21"), start_time: str = Form("23:30:00")):
     """<=30 s clip, sampled at 0.5 fps; every detection is placed in the chosen zone of that waypoint
     (zone polygons belong to the demo clips' reference frames, so they do not transfer to new footage)."""
+    require_full()
     S.limit(request, "upload")
     wp = next((w for w in SITE.waypoints if w.id == waypoint), None)
     if not wp or (zone and zone not in {z.id for z in wp.zones}):
@@ -549,6 +560,7 @@ def upload_status(job: str):
 async def try_frame(request: Request, file: UploadFile = File(...), waypoint: str = Form("yard"),
                     zone: str | None = Form(None), time_hhmm: str = Form("23:30"), day: str = Form("2026-12-21")):
     """One still image -> detector + VLM caption + the site's rules, as if the drone saw it at that time."""
+    require_full()
     S.limit(request, "frame")
     import cv2, numpy as np
     from perception.ingest import jpg

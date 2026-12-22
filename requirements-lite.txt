@@ -1,0 +1,10 @@
+# Slim build for 512 MB free hosts (Render): serves the precomputed demo; no torch, so clip upload and Try-a-frame are off.
+pydantic==2.13.5
+PyYAML==6.0.3
+numpy==2.5.3
+requests==2.34.2
+fastapi==0.168.4
+uvicorn[standard]==0.54.0
+python-multipart==0.0.32
+opencv-python-headless==5.0.0.93
+pillow==13.0.0.post1

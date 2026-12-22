@@ -12,7 +12,8 @@ export default function Try() {
   const [job, setJob] = useState(null), [err, setErr] = useState('')
   const [img, setImg] = useState(null), [ft, setFt] = useState('23:30'), [fr, setFr] = useState(null), [fbusy, setFbusy] = useState(false)
   const [sim, setSim] = useState(SIM), [simRes, setSimRes] = useState(null)
-  useEffect(() => { get('/api/site').then(setSite) }, [])
+  const [lite, setLite] = useState(null)
+  useEffect(() => { get('/api/site').then(setSite); get('/api/health').then(h => setLite(h.lite ? h.lite_note : null)).catch(() => {}) }, [])
   useEffect(() => { if (!job || ['done', 'error'].includes(job.status)) return; const id = setTimeout(() => get(`/api/upload/${job.id}`).then(setJob), 3000); return () => clearTimeout(id) }, [job])
   const zones = site?.waypoints.find(w => w.id === wp)?.zones || []
   const upload = async () => { setErr(''); const f = new FormData(); f.append('file', file); f.append('waypoint', wp); if (zone) f.append('zone', zone); f.append('day', day); f.append('start_time', st)
@@ -28,20 +29,22 @@ export default function Try() {
     {err && <p className="err" style={{ marginBottom: 12 }}>{err}</p>}
     <section className="try-grid">
       <div className="panel try-card rise d1"><div className="h2">Upload a clip</div><p className="note">Up to 30 s, sampled at 0.5 fps. Takes a few minutes on the free CPU server.</p>
+        {lite && <p className="lite-note"><b>Switched off on this free server.</b> {lite}</p>}
         <input type="file" accept="video/*" onChange={e => setFile(e.target.files[0])} className="input" />
         {wpSelect}
         <div className="row2"><div className="field"><span className="label">watch day</span><input className="input" value={day} onChange={e => setDay(e.target.value)} /></div><div className="field"><span className="label">start time</span><input className="input" value={st} onChange={e => setSt(e.target.value)} /></div></div>
-        <div><button className="btn bone" disabled={!file || (job && !['done', 'error'].includes(job.status))} onClick={upload}>Analyse clip<span className="ic">↗</span></button></div>
+        <div><button className="btn bone" disabled={!!lite || !file || (job && !['done', 'error'].includes(job.status))} onClick={upload}>Analyse clip<span className="ic">↗</span></button></div>
         {job && <div className="note">Job {job.id}: {job.status}{job.error ? ` — ${job.error}` : ''}</div>}
         {job?.status === 'done' && <><p style={{ fontFamily: 'var(--serif)', fontSize: 17 }}>{job.summary}</p>
           {job.incidents.map(i => <div key={i.id} style={{ display: 'grid', gridTemplateColumns: '110px 1fr', gap: 10, alignItems: 'center' }}>{i.image_url && <img src={url(i.image_url)} alt="" style={{ width: 110, borderRadius: 8 }} />}<span><span className={`chip ${i.severity === 'info' ? '' : 'v'}`}>{i.severity}</span> {i.summary}</span></div>)}
           {job.logs.slice(0, 8).map((l, n) => <div className="logline" key={n} style={{ padding: '2px 0' }}><span>·</span><span>{l}</span></div>)}</>}
       </div>
       <div className="panel try-card rise d2"><div className="h2">Try a single frame</div><p className="note">Detector + vision-model caption + the site's rules on one image.</p>
+        {lite && <p className="lite-note"><b>Switched off on this free server.</b> {lite}</p>}
         <input type="file" accept="image/*" onChange={e => setImg(e.target.files[0])} className="input" />
         {wpSelect}
         <div className="field"><span className="label">time seen</span><input className="input" value={ft} onChange={e => setFt(e.target.value)} /></div>
-        <div><button className="btn bone" disabled={!img || fbusy} onClick={tryFrame}>{fbusy ? 'Looking…' : 'Analyse frame'}<span className="ic">↗</span></button></div>
+        <div><button className="btn bone" disabled={!!lite || !img || fbusy} onClick={tryFrame}>{fbusy ? 'Looking…' : 'Analyse frame'}<span className="ic">↗</span></button></div>
         {fr && <><img src={url(fr.image_url)} alt="" style={{ width: '100%', borderRadius: 10 }} />
           <p style={{ fontFamily: 'var(--serif)', fontSize: 17 }}>{fr.caption?.caption}</p>
           <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>{fr.detections.map((d, n) => <span className="chip" key={n}>{d.cls} {d.conf}</span>)}</div>

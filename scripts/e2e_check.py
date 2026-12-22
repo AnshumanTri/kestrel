@@ -46,16 +46,23 @@ if dr["valid"]:
     bt = c.post("/api/rules/backtest", json={"yaml": dr["yaml"]}).json(); check("backtest", bt["frames"] > 500, f"hits {bt['hits']} pushes {bt['pushes']}")
 check("bad rule -> 422", c.post("/api/rules/backtest", json={"yaml": "- {id: x, name: y, category: safety, severity: critical, suppressible: true, when: {classes: [smoke]}}"}).status_code == 422)
 img = ROOT / "data/perception/frames/east_lot_night_0030.jpg"
-t0 = time.time(); tf = c.post("/api/try-frame", files={"file": ("f.jpg", img.read_bytes(), "image/jpeg")}, data={"waypoint": "east_lot", "time_hhmm": "00:10"}).json()
-check("try-a-frame", "detections" in tf, f"{len(tf['detections'])} dets, hits {[h['rule_id'] for h in tf['rule_hits']]}, {time.time()-t0:.0f}s")
-vid = ROOT / "data/video/east_lot_night.mp4"
-job = c.post("/api/upload", files={"file": ("e.mp4", vid.read_bytes(), "video/mp4")}, data={"waypoint": "east_lot", "day": "2026-12-21", "start_time": "23:50:00"}).json()
-t0 = time.time()
-while True:
-    j = c.get(f"/api/upload/{job['id']}").json()
-    if j["status"] in ("done", "error") or time.time() - t0 > 900: break
-    time.sleep(5)
-check("upload clip", j["status"] == "done", f"{time.time()-t0:.0f}s, incidents {[i['summary'] for i in j.get('incidents', []) if i['severity'] != 'info']} {j.get('error', '')}")
+if h.get("lite"):   # slim free-server build: both vision-model paths must refuse with the explanatory note
+    r1 = c.post("/api/try-frame", files={"file": ("f.jpg", img.read_bytes(), "image/jpeg")}, data={"waypoint": "east_lot"})
+    check("try-a-frame off (lite)", r1.status_code == 503 and "free demo server" in r1.text)
+    vid = ROOT / "data/video/east_lot_night.mp4"
+    r2 = c.post("/api/upload", files={"file": ("e.mp4", vid.read_bytes(), "video/mp4")}, data={"waypoint": "east_lot"})
+    check("upload off (lite)", r2.status_code == 503 and "free demo server" in r2.text)
+else:
+    t0 = time.time(); tf = c.post("/api/try-frame", files={"file": ("f.jpg", img.read_bytes(), "image/jpeg")}, data={"waypoint": "east_lot", "time_hhmm": "00:10"}).json()
+    check("try-a-frame", "detections" in tf, f"{len(tf['detections'])} dets, hits {[h['rule_id'] for h in tf['rule_hits']]}, {time.time()-t0:.0f}s")
+    vid = ROOT / "data/video/east_lot_night.mp4"
+    job = c.post("/api/upload", files={"file": ("e.mp4", vid.read_bytes(), "video/mp4")}, data={"waypoint": "east_lot", "day": "2026-12-21", "start_time": "23:50:00"}).json()
+    t0 = time.time()
+    while True:
+        j = c.get(f"/api/upload/{job['id']}").json()
+        if j["status"] in ("done", "error") or time.time() - t0 > 900: break
+        time.sleep(5)
+    check("upload clip", j["status"] == "done", f"{time.time()-t0:.0f}s, incidents {[i['summary'] for i in j.get('incidents', []) if i['severity'] != 'info']} {j.get('error', '')}")
 async def ws():
     async with websockets.connect(B.replace("http", "ws") + "/ws/replay?clip_id=dock_north&speed=20") as w:
         msgs = [json.loads(await w.recv()) for _ in range(19)]

@@ -409,3 +409,7 @@ html, body { background: #EFE7DA; }
   box-shadow: inset 0 0 0 1px rgb(15 55 43 / 0.14); color: var(--bone); font-weight: 600; }
 .hero-meta .pill.hot { box-shadow: inset 0 0 0 1px rgb(232 57 43 / 0.5); color: var(--v); background: rgb(255 241 236 / 0.9); }
 .watch-hero { gap: 10px; padding: 8px 0 20px; }
+
+/* free-server note on the Try page */
+.lite-note{margin:0;padding:10px 12px;border:1px solid rgba(232,57,43,.35);background:rgba(232,57,43,.07);border-radius:10px;font-size:13px;line-height:1.45;color:var(--bone)}
+.lite-note b{color:#B8281C}
