@@ -1,0 +1,78 @@
+{
+ "person": {
+  "tp": 115,
+  "fp": 69,
+  "fn": 2496,
+  "recall": 0.044,
+  "precision": 0.625
+ },
+ "person|60-80 m": {
+  "tp": 114,
+  "fp": 47,
+  "fn": 1576,
+  "recall": 0.067,
+  "precision": 0.708
+ },
+ "person|90-130 m": {
+  "tp": 1,
+  "fp": 22,
+  "fn": 920,
+  "recall": 0.001,
+  "precision": 0.043
+ },
+ "person|day": {
+  "tp": 4,
+  "fp": 20,
+  "fn": 548,
+  "recall": 0.007,
+  "precision": 0.167
+ },
+ "person|night": {
+  "tp": 111,
+  "fp": 49,
+  "fn": 1948,
+  "recall": 0.054,
+  "precision": 0.694
+ },
+ "vehicle": {
+  "tp": 212,
+  "fp": 55,
+  "fn": 1161,
+  "recall": 0.154,
+  "precision": 0.794
+ },
+ "vehicle|60-80 m": {
+  "tp": 105,
+  "fp": 25,
+  "fn": 366,
+  "recall": 0.223,
+  "precision": 0.808
+ },
+ "vehicle|90-130 m": {
+  "tp": 107,
+  "fp": 30,
+  "fn": 795,
+  "recall": 0.119,
+  "precision": 0.781
+ },
+ "vehicle|day": {
+  "tp": 179,
+  "fp": 46,
+  "fn": 299,
+  "recall": 0.374,
+  "precision": 0.796
+ },
+ "vehicle|night": {
+  "tp": 33,
+  "fp": 9,
+  "fn": 862,
+  "recall": 0.037,
+  "precision": 0.786
+ },
+ "_meta": {
+  "model": "PekingU/rtdetr_r50vd",
+  "threshold": 0.4,
+  "images": 579,
+  "sec_per_image": 1.257
+ }
+}

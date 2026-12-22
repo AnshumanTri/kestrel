@@ -1,0 +1,113 @@
+1
+00:00:00,000 --> 00:00:01,000
+<font size="28">FrameCnt: 1, DiffTime: 1000ms
+2026-12-21 11:50:00.000
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 88.0] [wind: 4.0] [waypoint: dock_north] </font>
+
+2
+00:00:01,001 --> 00:00:02,001
+<font size="28">FrameCnt: 2, DiffTime: 1000ms
+2026-12-21 11:50:01.001
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 88.0] [wind: 4.0] [waypoint: dock_north] </font>
+
+3
+00:00:02,002 --> 00:00:03,002
+<font size="28">FrameCnt: 3, DiffTime: 1000ms
+2026-12-21 11:50:02.002
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 88.0] [wind: 4.0] [waypoint: dock_north] </font>
+
+4
+00:00:03,003 --> 00:00:04,003
+<font size="28">FrameCnt: 4, DiffTime: 1000ms
+2026-12-21 11:50:03.003
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.9] [wind: 4.0] [waypoint: dock_north] </font>
+
+5
+00:00:04,004 --> 00:00:05,004
+<font size="28">FrameCnt: 5, DiffTime: 1000ms
+2026-12-21 11:50:04.004
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.9] [wind: 4.0] [waypoint: dock_north] </font>
+
+6
+00:00:05,005 --> 00:00:06,005
+<font size="28">FrameCnt: 6, DiffTime: 1000ms
+2026-12-21 11:50:05.005
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.9] [wind: 4.0] [waypoint: dock_north] </font>
+
+7
+00:00:06,006 --> 00:00:07,006
+<font size="28">FrameCnt: 7, DiffTime: 1000ms
+2026-12-21 11:50:06.006
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.9] [wind: 4.0] [waypoint: dock_north] </font>
+
+8
+00:00:07,007 --> 00:00:08,007
+<font size="28">FrameCnt: 8, DiffTime: 1000ms
+2026-12-21 11:50:07.007
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.9] [wind: 4.0] [waypoint: dock_north] </font>
+
+9
+00:00:08,008 --> 00:00:09,008
+<font size="28">FrameCnt: 9, DiffTime: 1000ms
+2026-12-21 11:50:08.008
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.8] [wind: 4.0] [waypoint: dock_north] </font>
+
+10
+00:00:09,009 --> 00:00:10,009
+<font size="28">FrameCnt: 10, DiffTime: 1000ms
+2026-12-21 11:50:09.009
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.8] [wind: 4.0] [waypoint: dock_north] </font>
+
+11
+00:00:10,010 --> 00:00:11,010
+<font size="28">FrameCnt: 11, DiffTime: 1000ms
+2026-12-21 11:50:10.010
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.8] [wind: 4.0] [waypoint: dock_north] </font>
+
+12
+00:00:11,011 --> 00:00:12,011
+<font size="28">FrameCnt: 12, DiffTime: 1000ms
+2026-12-21 11:50:11.011
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.8] [wind: 4.0] [waypoint: dock_north] </font>
+
+13
+00:00:12,012 --> 00:00:13,012
+<font size="28">FrameCnt: 13, DiffTime: 1000ms
+2026-12-21 11:50:12.012
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.8] [wind: 4.0] [waypoint: dock_north] </font>
+
+14
+00:00:13,013 --> 00:00:14,013
+<font size="28">FrameCnt: 14, DiffTime: 1000ms
+2026-12-21 11:50:13.013
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.7] [wind: 4.0] [waypoint: dock_north] </font>
+
+15
+00:00:14,014 --> 00:00:15,014
+<font size="28">FrameCnt: 15, DiffTime: 1000ms
+2026-12-21 11:50:14.014
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.7] [wind: 4.0] [waypoint: dock_north] </font>
+
+16
+00:00:15,015 --> 00:00:16,015
+<font size="28">FrameCnt: 16, DiffTime: 1000ms
+2026-12-21 11:50:15.015
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.7] [wind: 4.0] [waypoint: dock_north] </font>
+
+17
+00:00:16,016 --> 00:00:17,016
+<font size="28">FrameCnt: 17, DiffTime: 1000ms
+2026-12-21 11:50:16.016
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.7] [wind: 4.0] [waypoint: dock_north] </font>
+
+18
+00:00:17,017 --> 00:00:18,017
+<font size="28">FrameCnt: 18, DiffTime: 1000ms
+2026-12-21 11:50:17.017
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.7] [wind: 4.0] [waypoint: dock_north] </font>
+
+19
+00:00:18,018 --> 00:00:19,018
+<font size="28">FrameCnt: 19, DiffTime: 1000ms
+2026-12-21 11:50:18.018
+[latitude: 11.1762] [longitude: -74.2031] [rel_alt: 70] [gimbal_pitch: -90] [battery: 87.6] [wind: 4.0] [waypoint: dock_north] </font>

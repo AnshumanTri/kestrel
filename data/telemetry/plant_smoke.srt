@@ -1,0 +1,431 @@
+1
+00:00:00,000 --> 00:00:01,000
+<font size="28">FrameCnt: 1, DiffTime: 1000ms
+2026-12-21 15:00:00.000
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 88.0] [wind: 4.0] [waypoint: plant] </font>
+
+2
+00:00:01,001 --> 00:00:02,001
+<font size="28">FrameCnt: 2, DiffTime: 1000ms
+2026-12-21 15:00:01.001
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 88.0] [wind: 4.0] [waypoint: plant] </font>
+
+3
+00:00:02,002 --> 00:00:03,002
+<font size="28">FrameCnt: 3, DiffTime: 1000ms
+2026-12-21 15:00:02.002
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 88.0] [wind: 4.0] [waypoint: plant] </font>
+
+4
+00:00:03,003 --> 00:00:04,003
+<font size="28">FrameCnt: 4, DiffTime: 1000ms
+2026-12-21 15:00:03.003
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.9] [wind: 4.0] [waypoint: plant] </font>
+
+5
+00:00:04,004 --> 00:00:05,004
+<font size="28">FrameCnt: 5, DiffTime: 1000ms
+2026-12-21 15:00:04.004
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.9] [wind: 4.0] [waypoint: plant] </font>
+
+6
+00:00:05,005 --> 00:00:06,005
+<font size="28">FrameCnt: 6, DiffTime: 1000ms
+2026-12-21 15:00:05.005
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.9] [wind: 4.0] [waypoint: plant] </font>
+
+7
+00:00:06,006 --> 00:00:07,006
+<font size="28">FrameCnt: 7, DiffTime: 1000ms
+2026-12-21 15:00:06.006
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.9] [wind: 4.0] [waypoint: plant] </font>
+
+8
+00:00:07,007 --> 00:00:08,007
+<font size="28">FrameCnt: 8, DiffTime: 1000ms
+2026-12-21 15:00:07.007
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.9] [wind: 4.0] [waypoint: plant] </font>
+
+9
+00:00:08,008 --> 00:00:09,008
+<font size="28">FrameCnt: 9, DiffTime: 1000ms
+2026-12-21 15:00:08.008
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.8] [wind: 4.0] [waypoint: plant] </font>
+
+10
+00:00:09,009 --> 00:00:10,009
+<font size="28">FrameCnt: 10, DiffTime: 1000ms
+2026-12-21 15:00:09.009
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.8] [wind: 4.0] [waypoint: plant] </font>
+
+11
+00:00:10,010 --> 00:00:11,010
+<font size="28">FrameCnt: 11, DiffTime: 1000ms
+2026-12-21 15:00:10.010
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.8] [wind: 4.0] [waypoint: plant] </font>
+
+12
+00:00:11,011 --> 00:00:12,011
+<font size="28">FrameCnt: 12, DiffTime: 1000ms
+2026-12-21 15:00:11.011
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.8] [wind: 4.0] [waypoint: plant] </font>
+
+13
+00:00:12,012 --> 00:00:13,012
+<font size="28">FrameCnt: 13, DiffTime: 1000ms
+2026-12-21 15:00:12.012
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.8] [wind: 4.0] [waypoint: plant] </font>
+
+14
+00:00:13,013 --> 00:00:14,013
+<font size="28">FrameCnt: 14, DiffTime: 1000ms
+2026-12-21 15:00:13.013
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.7] [wind: 4.0] [waypoint: plant] </font>
+
+15
+00:00:14,014 --> 00:00:15,014
+<font size="28">FrameCnt: 15, DiffTime: 1000ms
+2026-12-21 15:00:14.014
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.7] [wind: 4.0] [waypoint: plant] </font>
+
+16
+00:00:15,015 --> 00:00:16,015
+<font size="28">FrameCnt: 16, DiffTime: 1000ms
+2026-12-21 15:00:15.015
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.7] [wind: 4.0] [waypoint: plant] </font>
+
+17
+00:00:16,016 --> 00:00:17,016
+<font size="28">FrameCnt: 17, DiffTime: 1000ms
+2026-12-21 15:00:16.016
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.7] [wind: 4.0] [waypoint: plant] </font>
+
+18
+00:00:17,017 --> 00:00:18,017
+<font size="28">FrameCnt: 18, DiffTime: 1000ms
+2026-12-21 15:00:17.017
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.7] [wind: 4.0] [waypoint: plant] </font>
+
+19
+00:00:18,018 --> 00:00:19,018
+<font size="28">FrameCnt: 19, DiffTime: 1000ms
+2026-12-21 15:00:18.018
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.6] [wind: 4.0] [waypoint: plant] </font>
+
+20
+00:00:19,019 --> 00:00:20,019
+<font size="28">FrameCnt: 20, DiffTime: 1000ms
+2026-12-21 15:00:19.019
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.6] [wind: 4.0] [waypoint: plant] </font>
+
+21
+00:00:20,020 --> 00:00:21,020
+<font size="28">FrameCnt: 21, DiffTime: 1000ms
+2026-12-21 15:00:20.020
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.6] [wind: 4.0] [waypoint: plant] </font>
+
+22
+00:00:21,021 --> 00:00:22,021
+<font size="28">FrameCnt: 22, DiffTime: 1000ms
+2026-12-21 15:00:21.021
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.6] [wind: 4.0] [waypoint: plant] </font>
+
+23
+00:00:22,022 --> 00:00:23,022
+<font size="28">FrameCnt: 23, DiffTime: 1000ms
+2026-12-21 15:00:22.022
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.6] [wind: 4.0] [waypoint: plant] </font>
+
+24
+00:00:23,023 --> 00:00:24,023
+<font size="28">FrameCnt: 24, DiffTime: 1000ms
+2026-12-21 15:00:23.023
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.5] [wind: 4.0] [waypoint: plant] </font>
+
+25
+00:00:24,024 --> 00:00:25,024
+<font size="28">FrameCnt: 25, DiffTime: 1000ms
+2026-12-21 15:00:24.024
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.5] [wind: 4.0] [waypoint: plant] </font>
+
+26
+00:00:25,025 --> 00:00:26,025
+<font size="28">FrameCnt: 26, DiffTime: 1000ms
+2026-12-21 15:00:25.025
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.5] [wind: 4.0] [waypoint: plant] </font>
+
+27
+00:00:26,026 --> 00:00:27,026
+<font size="28">FrameCnt: 27, DiffTime: 1000ms
+2026-12-21 15:00:26.026
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.5] [wind: 4.0] [waypoint: plant] </font>
+
+28
+00:00:27,027 --> 00:00:28,027
+<font size="28">FrameCnt: 28, DiffTime: 1000ms
+2026-12-21 15:00:27.027
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.5] [wind: 4.0] [waypoint: plant] </font>
+
+29
+00:00:28,028 --> 00:00:29,028
+<font size="28">FrameCnt: 29, DiffTime: 1000ms
+2026-12-21 15:00:28.028
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.4] [wind: 4.0] [waypoint: plant] </font>
+
+30
+00:00:29,029 --> 00:00:30,029
+<font size="28">FrameCnt: 30, DiffTime: 1000ms
+2026-12-21 15:00:29.029
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.4] [wind: 4.0] [waypoint: plant] </font>
+
+31
+00:00:30,030 --> 00:00:31,030
+<font size="28">FrameCnt: 31, DiffTime: 1000ms
+2026-12-21 15:00:30.030
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.4] [wind: 4.0] [waypoint: plant] </font>
+
+32
+00:00:31,031 --> 00:00:32,031
+<font size="28">FrameCnt: 32, DiffTime: 1000ms
+2026-12-21 15:00:31.031
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.4] [wind: 4.0] [waypoint: plant] </font>
+
+33
+00:00:32,032 --> 00:00:33,032
+<font size="28">FrameCnt: 33, DiffTime: 1000ms
+2026-12-21 15:00:32.032
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.4] [wind: 4.0] [waypoint: plant] </font>
+
+34
+00:00:33,033 --> 00:00:34,033
+<font size="28">FrameCnt: 34, DiffTime: 1000ms
+2026-12-21 15:00:33.033
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.3] [wind: 4.0] [waypoint: plant] </font>
+
+35
+00:00:34,034 --> 00:00:35,034
+<font size="28">FrameCnt: 35, DiffTime: 1000ms
+2026-12-21 15:00:34.034
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.3] [wind: 4.0] [waypoint: plant] </font>
+
+36
+00:00:35,035 --> 00:00:36,035
+<font size="28">FrameCnt: 36, DiffTime: 1000ms
+2026-12-21 15:00:35.035
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.3] [wind: 4.0] [waypoint: plant] </font>
+
+37
+00:00:36,036 --> 00:00:37,036
+<font size="28">FrameCnt: 37, DiffTime: 1000ms
+2026-12-21 15:00:36.036
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.3] [wind: 4.0] [waypoint: plant] </font>
+
+38
+00:00:37,037 --> 00:00:38,037
+<font size="28">FrameCnt: 38, DiffTime: 1000ms
+2026-12-21 15:00:37.037
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.3] [wind: 4.0] [waypoint: plant] </font>
+
+39
+00:00:38,038 --> 00:00:39,038
+<font size="28">FrameCnt: 39, DiffTime: 1000ms
+2026-12-21 15:00:38.038
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.2] [wind: 4.0] [waypoint: plant] </font>
+
+40
+00:00:39,039 --> 00:00:40,039
+<font size="28">FrameCnt: 40, DiffTime: 1000ms
+2026-12-21 15:00:39.039
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.2] [wind: 4.0] [waypoint: plant] </font>
+
+41
+00:00:40,040 --> 00:00:41,040
+<font size="28">FrameCnt: 41, DiffTime: 1000ms
+2026-12-21 15:00:40.040
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.2] [wind: 4.0] [waypoint: plant] </font>
+
+42
+00:00:41,041 --> 00:00:42,041
+<font size="28">FrameCnt: 42, DiffTime: 1000ms
+2026-12-21 15:00:41.041
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.2] [wind: 4.0] [waypoint: plant] </font>
+
+43
+00:00:42,042 --> 00:00:43,042
+<font size="28">FrameCnt: 43, DiffTime: 1000ms
+2026-12-21 15:00:42.042
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.2] [wind: 4.0] [waypoint: plant] </font>
+
+44
+00:00:43,043 --> 00:00:44,043
+<font size="28">FrameCnt: 44, DiffTime: 1000ms
+2026-12-21 15:00:43.043
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.1] [wind: 4.0] [waypoint: plant] </font>
+
+45
+00:00:44,044 --> 00:00:45,044
+<font size="28">FrameCnt: 45, DiffTime: 1000ms
+2026-12-21 15:00:44.044
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.1] [wind: 4.0] [waypoint: plant] </font>
+
+46
+00:00:45,045 --> 00:00:46,045
+<font size="28">FrameCnt: 46, DiffTime: 1000ms
+2026-12-21 15:00:45.045
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.1] [wind: 4.0] [waypoint: plant] </font>
+
+47
+00:00:46,046 --> 00:00:47,046
+<font size="28">FrameCnt: 47, DiffTime: 1000ms
+2026-12-21 15:00:46.046
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.1] [wind: 4.0] [waypoint: plant] </font>
+
+48
+00:00:47,047 --> 00:00:48,047
+<font size="28">FrameCnt: 48, DiffTime: 1000ms
+2026-12-21 15:00:47.047
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.1] [wind: 4.0] [waypoint: plant] </font>
+
+49
+00:00:48,048 --> 00:00:49,048
+<font size="28">FrameCnt: 49, DiffTime: 1000ms
+2026-12-21 15:00:48.048
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.0] [wind: 4.0] [waypoint: plant] </font>
+
+50
+00:00:49,049 --> 00:00:50,049
+<font size="28">FrameCnt: 50, DiffTime: 1000ms
+2026-12-21 15:00:49.049
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.0] [wind: 4.0] [waypoint: plant] </font>
+
+51
+00:00:50,050 --> 00:00:51,050
+<font size="28">FrameCnt: 51, DiffTime: 1000ms
+2026-12-21 15:00:50.050
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.0] [wind: 4.0] [waypoint: plant] </font>
+
+52
+00:00:51,051 --> 00:00:52,051
+<font size="28">FrameCnt: 52, DiffTime: 1000ms
+2026-12-21 15:00:51.051
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.0] [wind: 4.0] [waypoint: plant] </font>
+
+53
+00:00:52,052 --> 00:00:53,052
+<font size="28">FrameCnt: 53, DiffTime: 1000ms
+2026-12-21 15:00:52.052
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 87.0] [wind: 4.0] [waypoint: plant] </font>
+
+54
+00:00:53,053 --> 00:00:54,053
+<font size="28">FrameCnt: 54, DiffTime: 1000ms
+2026-12-21 15:00:53.053
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.9] [wind: 4.0] [waypoint: plant] </font>
+
+55
+00:00:54,054 --> 00:00:55,054
+<font size="28">FrameCnt: 55, DiffTime: 1000ms
+2026-12-21 15:00:54.054
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.9] [wind: 4.0] [waypoint: plant] </font>
+
+56
+00:00:55,055 --> 00:00:56,055
+<font size="28">FrameCnt: 56, DiffTime: 1000ms
+2026-12-21 15:00:55.055
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.9] [wind: 4.0] [waypoint: plant] </font>
+
+57
+00:00:56,056 --> 00:00:57,056
+<font size="28">FrameCnt: 57, DiffTime: 1000ms
+2026-12-21 15:00:56.056
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.9] [wind: 4.0] [waypoint: plant] </font>
+
+58
+00:00:57,057 --> 00:00:58,057
+<font size="28">FrameCnt: 58, DiffTime: 1000ms
+2026-12-21 15:00:57.057
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.9] [wind: 4.0] [waypoint: plant] </font>
+
+59
+00:00:58,058 --> 00:00:59,058
+<font size="28">FrameCnt: 59, DiffTime: 1000ms
+2026-12-21 15:00:58.058
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.8] [wind: 4.0] [waypoint: plant] </font>
+
+60
+00:00:59,059 --> 00:01:00,059
+<font size="28">FrameCnt: 60, DiffTime: 1000ms
+2026-12-21 15:00:59.059
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.8] [wind: 4.0] [waypoint: plant] </font>
+
+61
+00:01:00,060 --> 00:01:01,060
+<font size="28">FrameCnt: 61, DiffTime: 1000ms
+2026-12-21 15:01:00.060
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.8] [wind: 4.0] [waypoint: plant] </font>
+
+62
+00:01:01,061 --> 00:01:02,061
+<font size="28">FrameCnt: 62, DiffTime: 1000ms
+2026-12-21 15:01:01.061
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.8] [wind: 4.0] [waypoint: plant] </font>
+
+63
+00:01:02,062 --> 00:01:03,062
+<font size="28">FrameCnt: 63, DiffTime: 1000ms
+2026-12-21 15:01:02.062
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.8] [wind: 4.0] [waypoint: plant] </font>
+
+64
+00:01:03,063 --> 00:01:04,063
+<font size="28">FrameCnt: 64, DiffTime: 1000ms
+2026-12-21 15:01:03.063
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.7] [wind: 4.0] [waypoint: plant] </font>
+
+65
+00:01:04,064 --> 00:01:05,064
+<font size="28">FrameCnt: 65, DiffTime: 1000ms
+2026-12-21 15:01:04.064
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.7] [wind: 4.0] [waypoint: plant] </font>
+
+66
+00:01:05,065 --> 00:01:06,065
+<font size="28">FrameCnt: 66, DiffTime: 1000ms
+2026-12-21 15:01:05.065
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.7] [wind: 4.0] [waypoint: plant] </font>
+
+67
+00:01:06,066 --> 00:01:07,066
+<font size="28">FrameCnt: 67, DiffTime: 1000ms
+2026-12-21 15:01:06.066
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.7] [wind: 4.0] [waypoint: plant] </font>
+
+68
+00:01:07,067 --> 00:01:08,067
+<font size="28">FrameCnt: 68, DiffTime: 1000ms
+2026-12-21 15:01:07.067
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.7] [wind: 4.0] [waypoint: plant] </font>
+
+69
+00:01:08,068 --> 00:01:09,068
+<font size="28">FrameCnt: 69, DiffTime: 1000ms
+2026-12-21 15:01:08.068
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.6] [wind: 4.0] [waypoint: plant] </font>
+
+70
+00:01:09,069 --> 00:01:10,069
+<font size="28">FrameCnt: 70, DiffTime: 1000ms
+2026-12-21 15:01:09.069
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.6] [wind: 4.0] [waypoint: plant] </font>
+
+71
+00:01:10,070 --> 00:01:11,070
+<font size="28">FrameCnt: 71, DiffTime: 1000ms
+2026-12-21 15:01:10.070
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.6] [wind: 4.0] [waypoint: plant] </font>
+
+72
+00:01:11,071 --> 00:01:12,071
+<font size="28">FrameCnt: 72, DiffTime: 1000ms
+2026-12-21 15:01:11.071
+[rel_alt: 120] [gimbal_pitch: -15] [battery: 86.6] [wind: 4.0] [waypoint: plant] </font>

@@ -1,0 +1,191 @@
+1
+00:00:00,000 --> 00:00:00,500
+<font size="28">FrameCnt: 1, DiffTime: 500ms
+2026-12-21 12:00:00.000
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 88.0] [wind: 4.0] [waypoint: yard] </font>
+
+2
+00:00:00,501 --> 00:00:01,001
+<font size="28">FrameCnt: 2, DiffTime: 500ms
+2026-12-21 12:00:00.501
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 88.0] [wind: 4.0] [waypoint: yard] </font>
+
+3
+00:00:01,001 --> 00:00:01,501
+<font size="28">FrameCnt: 3, DiffTime: 500ms
+2026-12-21 12:00:01.001
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 88.0] [wind: 4.0] [waypoint: yard] </font>
+
+4
+00:00:01,502 --> 00:00:02,002
+<font size="28">FrameCnt: 4, DiffTime: 500ms
+2026-12-21 12:00:01.502
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 88.0] [wind: 4.0] [waypoint: yard] </font>
+
+5
+00:00:02,002 --> 00:00:02,502
+<font size="28">FrameCnt: 5, DiffTime: 500ms
+2026-12-21 12:00:02.002
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 88.0] [wind: 4.0] [waypoint: yard] </font>
+
+6
+00:00:02,502 --> 00:00:03,002
+<font size="28">FrameCnt: 6, DiffTime: 500ms
+2026-12-21 12:00:02.502
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.9] [wind: 4.0] [waypoint: yard] </font>
+
+7
+00:00:03,003 --> 00:00:03,503
+<font size="28">FrameCnt: 7, DiffTime: 500ms
+2026-12-21 12:00:03.003
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.9] [wind: 4.0] [waypoint: yard] </font>
+
+8
+00:00:03,504 --> 00:00:04,004
+<font size="28">FrameCnt: 8, DiffTime: 500ms
+2026-12-21 12:00:03.504
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.9] [wind: 4.0] [waypoint: yard] </font>
+
+9
+00:00:04,004 --> 00:00:04,504
+<font size="28">FrameCnt: 9, DiffTime: 500ms
+2026-12-21 12:00:04.004
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.9] [wind: 4.0] [waypoint: yard] </font>
+
+10
+00:00:04,505 --> 00:00:05,005
+<font size="28">FrameCnt: 10, DiffTime: 500ms
+2026-12-21 12:00:04.505
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.9] [wind: 4.0] [waypoint: yard] </font>
+
+11
+00:00:05,005 --> 00:00:05,505
+<font size="28">FrameCnt: 11, DiffTime: 500ms
+2026-12-21 12:00:05.005
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.9] [wind: 4.0] [waypoint: yard] </font>
+
+12
+00:00:05,506 --> 00:00:06,006
+<font size="28">FrameCnt: 12, DiffTime: 500ms
+2026-12-21 12:00:05.506
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.9] [wind: 4.0] [waypoint: yard] </font>
+
+13
+00:00:06,006 --> 00:00:06,506
+<font size="28">FrameCnt: 13, DiffTime: 500ms
+2026-12-21 12:00:06.006
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.9] [wind: 4.0] [waypoint: yard] </font>
+
+14
+00:00:06,506 --> 00:00:07,006
+<font size="28">FrameCnt: 14, DiffTime: 500ms
+2026-12-21 12:00:06.506
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.9] [wind: 4.0] [waypoint: yard] </font>
+
+15
+00:00:07,007 --> 00:00:07,507
+<font size="28">FrameCnt: 15, DiffTime: 500ms
+2026-12-21 12:00:07.007
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.9] [wind: 4.0] [waypoint: yard] </font>
+
+16
+00:00:07,508 --> 00:00:08,008
+<font size="28">FrameCnt: 16, DiffTime: 500ms
+2026-12-21 12:00:07.508
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.8] [wind: 4.0] [waypoint: yard] </font>
+
+17
+00:00:08,008 --> 00:00:08,508
+<font size="28">FrameCnt: 17, DiffTime: 500ms
+2026-12-21 12:00:08.008
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.8] [wind: 4.0] [waypoint: yard] </font>
+
+18
+00:00:08,508 --> 00:00:09,008
+<font size="28">FrameCnt: 18, DiffTime: 500ms
+2026-12-21 12:00:08.508
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.8] [wind: 4.0] [waypoint: yard] </font>
+
+19
+00:00:09,009 --> 00:00:09,509
+<font size="28">FrameCnt: 19, DiffTime: 500ms
+2026-12-21 12:00:09.009
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.8] [wind: 4.0] [waypoint: yard] </font>
+
+20
+00:00:09,510 --> 00:00:10,010
+<font size="28">FrameCnt: 20, DiffTime: 500ms
+2026-12-21 12:00:09.510
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.8] [wind: 4.0] [waypoint: yard] </font>
+
+21
+00:00:10,010 --> 00:00:10,510
+<font size="28">FrameCnt: 21, DiffTime: 500ms
+2026-12-21 12:00:10.010
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.8] [wind: 4.0] [waypoint: yard] </font>
+
+22
+00:00:10,511 --> 00:00:11,011
+<font size="28">FrameCnt: 22, DiffTime: 500ms
+2026-12-21 12:00:10.511
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.8] [wind: 4.0] [waypoint: yard] </font>
+
+23
+00:00:11,011 --> 00:00:11,511
+<font size="28">FrameCnt: 23, DiffTime: 500ms
+2026-12-21 12:00:11.011
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.8] [wind: 4.0] [waypoint: yard] </font>
+
+24
+00:00:11,511 --> 00:00:12,011
+<font size="28">FrameCnt: 24, DiffTime: 500ms
+2026-12-21 12:00:11.511
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.8] [wind: 4.0] [waypoint: yard] </font>
+
+25
+00:00:12,012 --> 00:00:12,512
+<font size="28">FrameCnt: 25, DiffTime: 500ms
+2026-12-21 12:00:12.012
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.8] [wind: 4.0] [waypoint: yard] </font>
+
+26
+00:00:12,513 --> 00:00:13,013
+<font size="28">FrameCnt: 26, DiffTime: 500ms
+2026-12-21 12:00:12.513
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.7] [wind: 4.0] [waypoint: yard] </font>
+
+27
+00:00:13,013 --> 00:00:13,513
+<font size="28">FrameCnt: 27, DiffTime: 500ms
+2026-12-21 12:00:13.013
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.7] [wind: 4.0] [waypoint: yard] </font>
+
+28
+00:00:13,514 --> 00:00:14,014
+<font size="28">FrameCnt: 28, DiffTime: 500ms
+2026-12-21 12:00:13.514
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.7] [wind: 4.0] [waypoint: yard] </font>
+
+29
+00:00:14,014 --> 00:00:14,514
+<font size="28">FrameCnt: 29, DiffTime: 500ms
+2026-12-21 12:00:14.014
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.7] [wind: 4.0] [waypoint: yard] </font>
+
+30
+00:00:14,514 --> 00:00:15,014
+<font size="28">FrameCnt: 30, DiffTime: 500ms
+2026-12-21 12:00:14.514
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.7] [wind: 4.0] [waypoint: yard] </font>
+
+31
+00:00:15,015 --> 00:00:15,515
+<font size="28">FrameCnt: 31, DiffTime: 500ms
+2026-12-21 12:00:15.015
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.7] [wind: 4.0] [waypoint: yard] </font>
+
+32
+00:00:15,515 --> 00:00:16,015
+<font size="28">FrameCnt: 32, DiffTime: 500ms
+2026-12-21 12:00:15.515
+[latitude: 11.175] [longitude: -74.2017] [rel_alt: 60] [gimbal_pitch: -60] [battery: 87.7] [wind: 4.0] [waypoint: yard] </font>

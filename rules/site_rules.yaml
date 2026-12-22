@@ -1,0 +1,178 @@
+# Kestrel alert rules. Every rule must say whether operator dismissals may suppress it.
+# Safety, intrusion and drone-health rules are suppressible: false (safety floor).
+- id: after_hours_presence
+  name: in restricted area after hours
+  category: perimeter
+  severity: warning
+  suppressible: true
+  when: {classes: [person], zones: {sensitivity: [restricted]}, schedule: after_hours}
+  verify: {vlm: true, question: "Is there a person in this area (not a shadow, statue or object)?",
+           second_look_if: {conf_lt: 0.5, quality_lt: 0.6}}
+  group: {by: [entity, zone], window_min: 30}
+  critical_if_dwell_s_gte: 300
+  recommend: [hold, switch_to_thermal, notify_guard]
+  message: "{entity} in {zone} outside site hours, {time}"
+
+- id: fence_crossing
+  name: at the perimeter fence
+  category: perimeter
+  severity: critical
+  suppressible: false
+  when: {classes: [person], zones: {ids: [gate_b_fence]}, schedule: after_hours, dwell_s_gte: 10}
+  verify: {vlm: true, question: "Is a person at, climbing or crossing the fence?"}
+  group: {by: [entity, zone], window_min: 30}
+  recommend: [hold, switch_to_thermal, speaker_warning, notify_guard]
+  message: "{entity} at {zone} outside site hours, {time}"
+
+- id: loitering
+  name: loitering
+  category: behaviour
+  severity: warning
+  suppressible: true
+  when: {classes: [person], zones: {sensitivity: [perimeter]}, schedule: after_hours, dwell_s_gte: 60}
+  verify: {vlm: true, question: "Is a person standing or lingering here (not just walking past)?",
+           second_look_if: {conf_lt: 0.5, quality_lt: 0.6}}
+  group: {by: [entity, zone], window_min: 30}
+  critical_if_dwell_s_gte: 300
+  recommend: [hold, switch_to_thermal, speaker_warning, notify_guard]
+  message: "{entity} loitering at {zone}, {time}"
+
+- id: repeat_visitor
+  name: repeat visit today
+  category: behaviour
+  severity: info
+  suppressible: true
+  when: {classes: [car, truck, van, pickup, person], visits_gte: 2}
+  group: {by: [entity], window_min: 720}
+  message: "{entity} seen again at {zone} (repeat visit), {time}"
+
+- id: unknown_vehicle_after_hours
+  name: unknown vehicle after hours
+  category: vehicle
+  severity: warning
+  suppressible: true
+  when: {classes: [car, truck, van, pickup, motorcycle], zones: {sensitivity: [restricted, perimeter]},
+         schedule: after_hours, allowlisted: false}
+  verify: {vlm: true, question: "Is there a vehicle in this area?"}
+  group: {by: [category, zone], window_min: 30}
+  recommend: [hold, orbit, notify_guard]
+  message: "Unknown vehicle ({entity}) at {zone} outside site hours, {time}"
+
+- id: blocking_gate
+  name: blocking the gate or fire lane
+  category: vehicle
+  severity: warning
+  suppressible: true
+  when: {classes: [car, truck, van, pickup], zones: {ids: [gate_b_lane, fire_lane, bus_loop]}, dwell_s_gte: 60}
+  verify: {vlm: true, question: "Is a vehicle parked or stopped in this lane?"}
+  group: {by: [category, zone], window_min: 60}
+  recommend: [hold, speaker_warning]
+  message: "{entity} blocking {zone}, {time}"
+
+- id: smoke_fire
+  name: smoke or fire
+  category: safety
+  severity: critical
+  suppressible: false
+  when: {classes: [smoke, fire], exclude_known_sources: true}
+  verify: {vlm: true, question: "Is there smoke or fire (not steam, dust, fog or chimney exhaust)?"}
+  group: {by: [category, zone], window_min: 30}
+  recommend: [hold, orbit, escalate]
+  message: "Smoke/fire at {zone}, {time}"
+
+- id: unattended_object
+  name: unattended object
+  category: safety
+  severity: warning
+  suppressible: false
+  when: {classes: [bag, suitcase, box], zones: {sensitivity: [perimeter, restricted]}, dwell_s_gte: 120,
+         absent_classes: [person]}
+  verify: {vlm: true, question: "Is there a bag, box or package left on its own with nobody next to it?"}
+  group: {by: [entity, zone], window_min: 60}
+  recommend: [hold, second_look, notify_guard]
+  message: "Unattended {entity} at {zone}, {time}"
+
+- id: person_down
+  name: person lying on the ground
+  category: safety
+  severity: critical
+  suppressible: false
+  when: {classes: [person_lying], dwell_s_gte: 20}
+  verify: {vlm: true, question: "Is a person lying on the ground?"}
+  group: {by: [entity, zone], window_min: 30}
+  recommend: [hold, notify_guard, escalate]
+  message: "Person lying on the ground at {zone}, {time}"
+
+- id: unusual_activity
+  name: unusual for this zone and hour
+  category: learned
+  severity: warning
+  suppressible: true
+  when: {classes: [person, car, truck, van, pickup], zones: {sensitivity: [restricted]}, unusual: true, allowlisted: false}
+  verify: {vlm: true, question: "Is there a person or vehicle here?"}
+  group: {by: [category, zone], window_min: 30}
+  recommend: [hold, second_look]
+  message: "{entity} at {zone}: unusual for this hour (learned baseline), {time}"
+
+- id: low_battery
+  name: drone battery low
+  category: system
+  severity: warning
+  suppressible: false
+  when: {battery_lt: 20}
+  group: {by: [category], window_min: 30}
+  recommend: [return_to_dock]
+  message: "Drone battery low, {time}"
+
+- id: high_wind
+  name: wind above safe limit
+  category: system
+  severity: warning
+  suppressible: false
+  when: {wind_gt: 12}
+  group: {by: [category], window_min: 30}
+  recommend: [return_to_dock]
+  message: "Wind above safe limit, {time}"
+
+- id: poor_visibility
+  name: poor visibility
+  category: system
+  severity: info
+  suppressible: true
+  when: {bad_quality_s_gte: 30}
+  group: {by: [category, zone], window_min: 30}
+  recommend: [second_look]
+  message: "Poor visibility at {zone} for 30 s+, {time}"
+
+- id: waypoint_unseen
+  name: waypoint not observed
+  category: system
+  severity: warning
+  suppressible: false
+  when: {waypoint_unseen_s_gte: 1800}
+  group: {by: [category, zone], window_min: 60}
+  recommend: [second_look]
+  message: "{zone} not observed for 30+ min (coverage gap), {time}"
+
+# --- warehouse operations (daytime) ---
+- id: pedestrian_in_truck_yard
+  name: person on foot among trucks
+  category: behaviour
+  severity: warning
+  suppressible: true
+  when: {classes: [person], zones: {ids: [yard_zone, truck_court]}, with_classes: [truck, trailer], dwell_s_gte: 4}
+  verify: {vlm: true, question: "Is there a person on foot close to trucks or trailers in this image?",
+           second_look_if: {conf_lt: 0.5}}
+  group: {by: [category, zone], window_min: 30}
+  recommend: [hold, second_look, speaker_warning]
+  message: "{entity} on foot among trucks at {zone}, {time}"
+- id: private_vehicle_in_truck_court
+  name: private car in the truck court
+  category: vehicle
+  severity: warning
+  suppressible: true
+  when: {classes: [car], zones: {ids: [truck_court]}, dwell_s_gte: 5}
+  verify: {vlm: true, question: "Is there a small passenger car or pickup (not a truck, cab or trailer) in this truck loading area?"}
+  group: {by: [category, zone], window_min: 30}
+  recommend: [hold, second_look, notify_guard]
+  message: "Private vehicle ({entity}) in {zone}, {time}"

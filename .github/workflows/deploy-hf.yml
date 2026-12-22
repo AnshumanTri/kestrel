@@ -1,0 +1,23 @@
+# Pushes every commit on main to the Hugging Face Space (Docker). Needs repo secret HF_TOKEN (write token).
+name: Deploy to Hugging Face Space
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0, lfs: true }
+      - name: Prepare Space files
+        run: |
+          cp deploy/HF_SPACE_README.md README.md
+          git rm -r -q --cached docs/img .github || true
+          rm -rf docs/img
+          git config user.email "actions@github.com" && git config user.name "github-actions"
+          git add -A && git commit -q -m "Space build from ${GITHUB_SHA::7}"
+      - name: Push to Space
+        env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
+        run: |
+          git lfs install
+          git push --force "https://Anshuman07777:${HF_TOKEN}@huggingface.co/spaces/Anshuman07777/kestrel" HEAD:main

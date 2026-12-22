@@ -1,0 +1,36 @@
+# Real footage -> patrol waypoints. mission_start: simulated patrol clock (watch day + local time).
+- {id: dock_north, path: /home/claude/data/raw/mixkit/30453-720.mp4, source: "Mixkit 30453 (Trailers parked outside a warehouse)",
+   license: "Mixkit Stock Video Free License", waypoint: dock_north, default_zone: truck_court, day: "2026-12-21",
+   start_time: "11:50:00", sample_fps: 1, width: 1280, gps: [11.1762, -74.2031], rel_alt: 70, gimbal_pitch: -90,
+   detector: vlm}
+- {id: yard_day, path: /mnt/user-data/uploads/13450403_2560_1440_60fps.mp4, source: "Pexels 13450403", license: "Pexels License",
+   waypoint: yard, default_zone: yard_zone, day: "2026-12-21", start_time: "12:00:00", sample_fps: 2, width: 1280,
+   gps: [11.1750, -74.2017], rel_alt: 60, gimbal_pitch: -60}
+- {id: depot_day, path: /mnt/user-data/uploads/20654633-uhd_3840_2160_30fps.mp4, source: "Pexels 20654633", license: "Pexels License",
+   waypoint: loading_dock, default_zone: dock_zone, day: "2026-12-21", start_time: "13:30:00", sample_fps: 2, width: 1280,
+   rel_alt: 45, gimbal_pitch: -25}
+- {id: plant_smoke, path: /mnt/user-data/uploads/93b7d61c-12638395_960_540_60fps.mp4, source: "Pexels 12638395", license: "Pexels License",
+   waypoint: plant, default_zone: chimney_zone, day: "2026-12-21", start_time: "15:00:00", sample_fps: 1, width: 960,
+   rel_alt: 120, gimbal_pitch: -15}
+- {id: north_works_day, path: /mnt/user-data/uploads/f7371d09-14566096_960_540_60fps.mp4, source: "Pexels 14566096", license: "Pexels License",
+   waypoint: north_works, default_zone: north_works_yard, day: "2026-12-21", start_time: "16:00:00", sample_fps: 1, width: 960,
+   rel_alt: 70, gimbal_pitch: -5}
+- {id: visitor_lot_night, path: /mnt/user-data/uploads/b6380276-5607784-sd_960_540_30fps.mp4, source: "Pexels 5607784", license: "Pexels License",
+   waypoint: visitor_parking, default_zone: visitor_lot, day: "2026-12-21", start_time: "22:30:00", sample_fps: 1, width: 960,
+   rel_alt: 120, gimbal_pitch: -90}
+- {id: east_lot_night, path: /mnt/user-data/uploads/d2f3f96d-12374854-hd_1920_1080_60fps.mp4, source: "Pexels 12374854", license: "Pexels License",
+   waypoint: east_lot, default_zone: east_lot_zone, day: "2026-12-21", start_time: "00:05:00", sample_fps: 2, width: 1280,
+   rel_alt: 30, gimbal_pitch: -70}
+- {id: bus_loop_sunday, path: /home/claude/data/raw/meva/2018-03-11.14-10-34.14-12-48.uav1.mp4,
+   source: "MEVA KF1 UAV 2018-03-11.14-10-34 (Kitware/IARPA)", license: "CC BY 4.0",
+   waypoint: bus_loop, default_zone: campus_roads, day: "2026-12-20", start_time: "14:10:00", sample_fps: 1, width: 1920, tiles: 2,
+   rel_alt: 100, gimbal_pitch: -50,
+   zones: [{id: bus_loop, polygon: [[540,520],[620,490],[800,490],[880,560],[880,700],[1000,850],[1080,1080],[600,1080],[560,760]]}]}
+- {id: bus_loop_mon_a, path: /home/claude/data/raw/meva/2018-03-12.10-09-25.10-09-54.uav1.mp4,
+   source: "MEVA KF1 UAV 2018-03-12.10-09-25 (Kitware/IARPA)", license: "CC BY 4.0",
+   waypoint: bus_loop, default_zone: campus_roads, day: "2026-12-21", start_time: "10:09:25", sample_fps: 1, width: 1920, tiles: 2,
+   rel_alt: 100, gimbal_pitch: -50}
+- {id: bus_loop_mon_b, path: /home/claude/data/raw/meva/2018-03-12.10-22-19.10-22-49.uav1.mp4,
+   source: "MEVA KF1 UAV 2018-03-12.10-22-19 (Kitware/IARPA)", license: "CC BY 4.0",
+   waypoint: bus_loop, default_zone: campus_roads, day: "2026-12-21", start_time: "10:22:19", sample_fps: 1, width: 1920, tiles: 2,
+   rel_alt: 100, gimbal_pitch: -50}

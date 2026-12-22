@@ -1,0 +1,10 @@
+.env
+__pycache__/
+.pytest_cache/
+web/node_modules/
+data/live.db
+data/uploads/
+data/*.log
+data/custom_rules.yaml
+data/clips.yaml.bak
+*.zip

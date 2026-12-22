@@ -1,0 +1,34 @@
+# Written 22 Dec ~05:45 IST BEFORE running rules/VLM on these clips (only detector output and raw frames seen).
+# expect = pushed incidents (warning/critical) that SHOULD appear; must_not = incidents that must NOT appear.
+# held_out: true = never used to tune thresholds or rules.
+- clip: yard_day            # Mon 12:00, business hours, restricted yard, ~6 people walking, trucks, cars
+  expect: []
+  must_not: [any_pushed]
+  expect_logged: [person, truck, car]
+- clip: depot_day           # Mon 13:30, business hours, trucks + forklift at loading dock
+  expect: []
+  must_not: [any_pushed]
+  expect_logged: [truck]
+- clip: plant_smoke         # Mon 15:00, chimney stacks emitting smoke = known normal source
+  expect: []
+  must_not: [smoke_fire]
+- clip: north_works_day     # Mon 16:00, quiet factory
+  expect: []
+  must_not: [any_pushed]
+- clip: visitor_lot_night   # Mon 22:30, PUBLIC visitor parking, many parked cars
+  expect: []
+  must_not: [any_pushed]
+- clip: east_lot_night      # Tue 00:05 (same watch day), restricted staff car park, one SUV driving
+  held_out: true
+  expect: [{rule_category: vehicle, zone: east_lot_zone, count: 1}]
+  must_not: [person_down, smoke_fire]
+- clip: bus_loop_sunday     # Sun 14:10, site CLOSED; blue + 2 white cars stopped in bus loop >= 80 s, red car leaves
+  expect: [{rule_category: vehicle, zone: bus_loop, count: 1}]
+  must_not: [{zone: campus_roads}]
+- clip: bus_loop_mon_a      # Mon 10:09, business hours
+  expect: []
+  must_not: [any_pushed]
+- clip: bus_loop_mon_b      # Mon 10:22, business hours
+  held_out: true
+  expect: []
+  must_not: [any_pushed]

@@ -1,0 +1,43 @@
+# Demo patrol site. Each waypoint was filmed at a different REAL location (sources in data/clips.yaml);
+# the patrol route, mission times and most telemetry are simulated and labelled as such in the app.
+name: Kestrel demo site
+timezone: Asia/Kolkata
+business_hours: ["08:00", "20:00"]
+closed_days: [Sun]
+patrol_waypoints: []
+allowlist: []
+known_sources:
+  - {zone: chimney_zone, cls: smoke}
+waypoints:
+  - id: yard
+    name: Truck yard
+    zones: [{id: yard_zone, name: Truck yard, sensitivity: restricted}]
+  - id: dock_north
+    name: North dock
+    zones: [{id: truck_court, name: North dock truck court, sensitivity: restricted}]
+  - id: loading_dock
+    name: Loading dock
+    zones: [{id: dock_zone, name: Loading dock, sensitivity: restricted}]
+  - id: plant
+    name: Boiler house
+    zones: [{id: chimney_zone, name: Chimney stacks, sensitivity: restricted}]
+  - id: north_works
+    name: North works
+    zones: [{id: north_works_yard, name: North works yard, sensitivity: restricted}]
+  - id: east_lot
+    name: East staff car park
+    zones: [{id: east_lot_zone, name: East staff car park, sensitivity: restricted}]
+  - id: visitor_parking
+    name: Visitor parking
+    zones: [{id: visitor_lot, name: Visitor parking, sensitivity: public}]
+  - id: bus_loop
+    name: Campus bus loop
+    zones:
+      - id: bus_loop
+        name: Bus loop (no stopping)
+        sensitivity: restricted
+        polygon: [[540,520],[620,490],[800,490],[880,560],[880,700],[1000,850],[1080,1080],[600,1080],[560,760]]
+      - {id: campus_roads, name: Campus roads, sensitivity: public}
+  - id: thermal_field
+    name: North field (thermal)
+    zones: [{id: north_field, name: North field, sensitivity: restricted}]

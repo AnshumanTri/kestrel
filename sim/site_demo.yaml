@@ -1,0 +1,29 @@
+name: Demo logistics yard
+timezone: Asia/Kolkata
+business_hours: ["08:00", "20:00"]
+patrol_waypoints: [gate_b, yard, loading_dock]
+allowlist: ["white staff van"]
+known_sources:
+  - {zone: chimney_zone, cls: smoke}
+waypoints:
+  - id: gate_b
+    name: Gate B
+    zones:
+      - {id: gate_b_fence, name: Gate B fence, sensitivity: perimeter}
+      - {id: gate_b_lane, name: Gate B lane, sensitivity: perimeter}
+      - {id: road, name: Public road, sensitivity: public}
+  - id: yard
+    name: Truck yard
+    zones:
+      - {id: yard_zone, name: Truck yard, sensitivity: restricted}
+      - {id: driveway, name: Driveway, sensitivity: restricted}
+      - {id: fire_lane, name: Fire lane, sensitivity: restricted}
+  - id: loading_dock
+    name: Loading dock
+    zones:
+      - {id: dock_zone, name: Loading dock, sensitivity: restricted}
+  - id: plant
+    name: Boiler house
+    zones:
+      - {id: chimney_zone, name: Chimney, sensitivity: restricted}
+      - {id: plant_yard, name: Plant yard, sensitivity: restricted}

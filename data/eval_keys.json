@@ -1,0 +1,72 @@
+{
+ "clips": [
+  {
+   "clip": "yard_day",
+   "held_out": false,
+   "pushed": 0,
+   "pass": true,
+   "problems": []
+  },
+  {
+   "clip": "depot_day",
+   "held_out": false,
+   "pushed": 0,
+   "pass": true,
+   "problems": []
+  },
+  {
+   "clip": "plant_smoke",
+   "held_out": false,
+   "pushed": 0,
+   "pass": true,
+   "problems": []
+  },
+  {
+   "clip": "north_works_day",
+   "held_out": false,
+   "pushed": 0,
+   "pass": true,
+   "problems": []
+  },
+  {
+   "clip": "visitor_lot_night",
+   "held_out": false,
+   "pushed": 0,
+   "pass": true,
+   "problems": []
+  },
+  {
+   "clip": "east_lot_night",
+   "held_out": true,
+   "pushed": 1,
+   "pass": true,
+   "problems": []
+  },
+  {
+   "clip": "bus_loop_sunday",
+   "held_out": false,
+   "pushed": 1,
+   "pass": true,
+   "problems": []
+  },
+  {
+   "clip": "bus_loop_mon_a",
+   "held_out": false,
+   "pushed": 0,
+   "pass": true,
+   "problems": []
+  },
+  {
+   "clip": "bus_loop_mon_b",
+   "held_out": true,
+   "pushed": 0,
+   "pass": true,
+   "problems": []
+  }
+ ],
+ "expected_found": 2,
+ "missed": 0,
+ "false_pushes": 0,
+ "clips_passed": 9,
+ "clips_total": 9
+}

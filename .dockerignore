@@ -1,0 +1,8 @@
+.env
+**/__pycache__
+data/live.db
+data/uploads
+data/*.log
+tests/
+deploy/
+*.zip
