@@ -11,10 +11,11 @@ jobs:
         with: { fetch-depth: 0, lfs: true }
       - name: Prepare Space files
         run: |
+          # One commit with no history: the README screenshots in docs/img are plain git binaries, which the Space rejects.
           cp deploy/HF_SPACE_README.md README.md
-          git rm -r -q --cached docs/img .github || true
-          rm -rf docs/img
+          rm -rf docs/img .github
           git config user.email "actions@github.com" && git config user.name "github-actions"
+          git checkout -q --orphan space
           git add -A && git commit -q -m "Space build from ${GITHUB_SHA::7}"
       - name: Create Space if missing and set its secrets
         env:
@@ -45,4 +46,4 @@ jobs:
         run: |
           git lfs install
           git push --force "https://Anshuman07777:${HF_TOKEN}@huggingface.co/spaces/Anshuman07777/kestrel" HEAD:main 2>&1 | sed "s/${HF_TOKEN}/***/g" | tee push.log
-          if [ "${PIPESTATUS[0]}" != "0" ]; then echo "::error::Push to Space failed: $(tail -3 push.log | tr '\n' ' ')"; exit 1; fi
+          if [ "${PIPESTATUS[0]}" != "0" ]; then echo "::error::Push to Space failed: $(grep -i 'remote:' push.log | tail -6 | tr '\n' ' ')"; exit 1; fi
