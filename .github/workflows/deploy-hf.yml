@@ -16,6 +16,22 @@ jobs:
           rm -rf docs/img
           git config user.email "actions@github.com" && git config user.name "github-actions"
           git add -A && git commit -q -m "Space build from ${GITHUB_SHA::7}"
+      - name: Create Space if missing and set its secrets
+        env:
+          HF_TOKEN: "${{ secrets.HF_TOKEN }}"
+          GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"
+          GROQ_API_KEY: "${{ secrets.GROQ_API_KEY }}"
+        run: |
+          pip install -q huggingface_hub
+          python - <<'EOF'
+          import os
+          from huggingface_hub import HfApi
+          api, rid = HfApi(token=os.environ["HF_TOKEN"]), "Anshuman07777/kestrel"
+          api.create_repo(rid, repo_type="space", space_sdk="docker", exist_ok=True)
+          for k in ("GEMINI_API_KEY", "GROQ_API_KEY"):
+              if os.environ.get(k):
+                  api.add_space_secret(rid, k, os.environ[k])
+          EOF
       - name: Push to Space
         env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
         run: |
