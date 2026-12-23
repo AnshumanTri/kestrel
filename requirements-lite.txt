@@ -7,4 +7,4 @@ fastapi==0.168.4
 uvicorn[standard]==0.54.0
 python-multipart==0.0.32
 opencv-python-headless==5.0.0.93
-pillow==13.0.0.post1
+pillow==13.0.0
