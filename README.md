@@ -4,7 +4,11 @@ Kestrel watches a security drone's video and telemetry, remembers every person a
 tells the operator only about the few moments that need a person. Every frame is indexed and searchable,
 and you can ask it questions in plain English.
 
-**Live demo:** https://anshuman07777-kestrel.hf.space · built for the FlytBase Agentic AI Engineer assignment.
+**Live demo:** https://kestrel-q0fs.onrender.com · built for the FlytBase Agentic AI Engineer assignment.
+
+> The demo runs on Render's free plan (512 MB). The first visit after it has been idle takes about a minute to
+> wake up. Clip upload and Try-a-frame are switched off there, because the vision models need about 2 GB; run the
+> full build locally (below) to use them.
 
 ![Live watch](docs/img/live-watch.jpg)
 
@@ -112,9 +116,13 @@ python eval/check_keys.py && python eval/evaluate.py --price-in 0.30 --price-out
 | `data/` | precomputed patrol (database, frames, maps, web video, model cache) |
 
 ## Deployment
-The app is one Docker image (`Dockerfile`): FastAPI serves the API and the built dashboard on port 7860.
-`.github/workflows/deploy-hf.yml` pushes every commit on `main` to the Hugging Face Space. It needs a write
-token in the repo secret `HF_TOKEN`. The Space needs `GEMINI_API_KEY` and `GROQ_API_KEY` as Space secrets.
+- **Live (Render free plan):** `Dockerfile.render` builds a slim image from `requirements-lite.txt` with no torch,
+  and sets `KESTREL_LITE=1`. This serves the precomputed patrol: dashboard, video, frame index, Ask, Rule Studio,
+  text-frame simulator and Evidence. Clip upload and Try-a-frame return a note instead. Peak memory is about 95 MB.
+  Render redeploys on every push to `main`. `GEMINI_API_KEY` and `GROQ_API_KEY` are Render environment variables.
+- **Full build:** `Dockerfile` (port 7860) includes torch, RT-DETR and CLIP, so upload and Try-a-frame work. It
+  needs about 2 GB of memory. `.github/workflows/deploy-hf.yml` can push it to a Hugging Face Space, but new free
+  Hugging Face accounts currently have a CPU quota of 0, so that Space does not start.
 
 ## Data, models and licences
 - Footage: Mixkit 30453 "Trailers parked outside a warehouse" (Mixkit free licence), Pexels 13450403, 20654633,
